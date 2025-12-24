@@ -1,0 +1,19 @@
+{
+  "stops": [
+    {
+      "name": "North Pole",
+      "lat": 90,
+      "lng": 135
+    },
+    {
+      "name": "Japan",
+      "lat": 36,
+      "lng": 138
+    },
+    {
+      "name": "USA",
+      "lat": 38,
+      "lng": -97
+    }
+  ]
+}
